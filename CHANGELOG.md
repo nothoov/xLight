@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3](https://github.com/nothoov/xLight/releases/tag/v0.3)
+
+- Added independent edge selection in the monitor preview and positioning for shorter glow segments.
+- Added named lighting presets for appearance and display settings, with quick switching from the notification-area menu.
+- Added adjustable softness and three cursor clearance sizes. The spot under the pointer is fully transparent at each size.
+- Added an option to pause the glow on the display occupied by a fullscreen app and restore it afterward.
+- Redesigned the floating toolbar as a compact row of icons with tooltips and a drag grip. With all controls visible, it measures 292 px wide at 100% scaling.
+
 ## [0.2](https://github.com/nothoov/xLight/releases/tag/v0.2)
 
 - Added **Glow width** and **Glow length**. Set the thickness from 30 to 160 logical pixels and light 20–100% of each edge. Shorter segments stay centered.
