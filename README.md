@@ -2,25 +2,37 @@
 
 # xLight
 
-Adjustable screen-edge lighting for Windows. Use the edges of your display as a soft light for video calls, recording, or streaming.
+Use the edges of your display as a soft light for video calls, recording, or streaming. xLight lets you adjust the glow on one display or all of them.
 
-**[Download xLight.exe](https://github.com/nothoov/xLight/releases/latest/download/xLight.exe)** · [Release notes](https://github.com/nothoov/xLight/releases/latest)
+**[Download xLight.exe](https://github.com/nothoov/xLight/releases/latest/download/xLight.exe)** · [Release notes](https://github.com/nothoov/xLight/releases/latest) · [Changelog](CHANGELOG.md)
 
-Runs on 64-bit Windows 10 version 2004 or later and Windows 11. Download the executable and run it directly.
+xLight runs on 64-bit Windows 10 version 2004 or later and Windows 11. Download the executable and run it directly.
 
 ## Screenshots
 
-![xLight settings showing the live monitor preview, brightness and color temperature sliders, and display options](assets/settings.png)
+| Full-length glow | Shorter, wider glow |
+| --- | --- |
+| ![xLight settings showing the continuous monitor glow at 80 px width and 100% length](assets/settings.png) | ![xLight settings showing four centered glow segments at 140 px width and 40% length](assets/settings-partial.png) |
 
-![xLight floating toolbar with controls for power, brightness, color temperature, displays, and settings](assets/toolbar.png)
+![xLight's floating toolbar with power, brightness, color temperature, display, and settings controls](assets/toolbar.png)
 
-## Using xLight
+## Shape the glow
 
-- Open **Settings** from the floating toolbar or the xLight icon in the Windows notification area.
-- Use the live preview to set **Brightness** from 20% to 100% and shift **Color temperature** from cool blue-white to warm amber.
-- Select one connected display or **All displays**. The glow lets clicks through and clears around the pointer near the edge.
-- Drag the toolbar by its dotted grip. Choose **Reset toolbar position** to return it to its default spot, or turn off **Show floating toolbar** and keep using the notification-area menu.
-- Turn on **Exclude from screen capture** to hide the glow and floating toolbar in apps that support Windows capture exclusion.
+Open **Settings** from the floating toolbar or the xLight icon in the Windows notification area. The monitor preview shows your adjustments as you make them.
+
+| Setting | Range |
+| --- | --- |
+| **Brightness** | 20–100% |
+| **Color temperature** | Cool blue-white to warm amber |
+| **Glow width** | 30–160 logical pixels |
+| **Glow length** | 20–100% of each edge. Shorter segments stay centered. |
+| **Display** | One connected display or all displays |
+
+The glow lets clicks through. A clear spot follows the pointer when you move over the light, so you can see what’s underneath. Enable **Exclude from screen capture** to hide the glow and toolbar in capture apps that support Windows capture exclusion.
+
+## Quick controls
+
+Drag the dotted grip to move the toolbar. To put it back, choose **Reset toolbar position** in Settings. You can also hide the toolbar and use the notification-area menu.
 
 | Shortcut | Action |
 | --- | --- |
@@ -30,4 +42,4 @@ Runs on 64-bit Windows 10 version 2004 or later and Windows 11. Download the exe
 
 ## Updating
 
-Choose **Check for updates** in Settings to find the latest xLight release. Exit xLight from the toolbar or notification-area menu before replacing your executable. Your settings carry over when you open the new version.
+Choose **Check for updates** in Settings or download the latest release above. Exit xLight before replacing the executable. Your preferences are saved between versions.
