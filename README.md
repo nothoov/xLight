@@ -1,26 +1,33 @@
-<p align="center"><img src="assets/xlight-logo.png" width="120" alt="xLight logo with a metallic cyan X inside a bulb"></p>
+<p align="center"><img src="assets/xlight-logo.png" width="120" alt="xLight bulb logo with a metallic cyan X"></p>
 
 # xLight
 
-xLight adds an adjustable glow around your Windows displays for video calls, streaming, and everyday use. Set the brightness and color temperature from a live preview, then use the floating toolbar or keyboard shortcuts to adjust the light while you work.
+Adjustable screen-edge lighting for Windows. Use the edges of your display as a soft light for video calls, recording, or streaming.
 
-**[Download xLight for Windows](https://github.com/nothoov/xLight/releases/latest)**
+**[Download xLight.exe](https://github.com/nothoov/xLight/releases/latest/download/xLight.exe)** · [Release notes](https://github.com/nothoov/xLight/releases/latest)
+
+Runs on 64-bit Windows 10 version 2004 or later and Windows 11. Download the executable and run it directly.
 
 ## Screenshots
 
-![xLight settings with a live monitor preview, brightness and temperature sliders, and display controls](assets/settings.png)
+![xLight settings showing the live monitor preview, brightness and color temperature sliders, and display options](assets/settings.png)
 
-![xLight floating toolbar with power, brightness, temperature, display, and settings controls](assets/toolbar.png)
+![xLight floating toolbar with controls for power, brightness, color temperature, displays, and settings](assets/toolbar.png)
 
-## Getting started
+## Using xLight
 
-1. Download **xLight.exe** from the latest release and run it on 64-bit Windows 10 (version 2004 or later) or Windows 11.
-2. Open **Settings** from the floating toolbar or the xLight icon in the Windows notification area.
-3. Choose a display or use **All displays**. Drag the dotted grip to move the toolbar. Use **Reset toolbar position** in Settings to return it to its default spot.
-4. Enable **Exclude from screen capture** to omit the glow and floating controls from supported Windows capture tools.
+- Open **Settings** from the floating toolbar or the xLight icon in the Windows notification area.
+- Use the live preview to set **Brightness** from 20% to 100% and shift **Color temperature** from cool blue-white to warm amber.
+- Select one connected display or **All displays**. The glow lets clicks through and clears around the pointer near the edge.
+- Drag the toolbar by its dotted grip. Choose **Reset toolbar position** to return it to its default spot, or turn off **Show floating toolbar** and keep using the notification-area menu.
+- Turn on **Exclude from screen capture** to hide the glow and floating toolbar in apps that support Windows capture exclusion.
 
 | Shortcut | Action |
 | --- | --- |
 | `Ctrl+Shift+L` | Toggle the light |
 | `Ctrl+Shift+↑` | Increase brightness |
 | `Ctrl+Shift+↓` | Decrease brightness |
+
+## Updating
+
+Choose **Check for updates** in Settings to find the latest xLight release. Exit xLight from the toolbar or notification-area menu before replacing your executable. Your settings carry over when you open the new version.
