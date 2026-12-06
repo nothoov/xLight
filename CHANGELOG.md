@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.1](https://github.com/nothoov/xLight/releases/tag/v0.3.1)
+
+- Added **Edge fit** in Settings. **Screen edges** reaches the physical screen boundary, including all four corners when all edges are enabled at 100% length. **Inset frame** keeps the rounded glow above the taskbar.
+- The monitor preview shows the selected fit, and xLight remembers it after restart. Both modes keep the glow click-through and clear it under the pointer.
+
 ## [0.3](https://github.com/nothoov/xLight/releases/tag/v0.3)
 
 - Added independent edge selection in the monitor preview and positioning for shorter glow segments.
