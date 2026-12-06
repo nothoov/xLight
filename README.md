@@ -10,9 +10,9 @@ xLight runs on 64-bit Windows 10 version 2004 or later and Windows 11. Download 
 
 ## Screenshots
 
-| All four edges | Shortened top and left edges |
+| Screen edges | Inset frame |
 | --- | --- |
-| ![xLight Settings with all four edges enabled and lighting preset controls](assets/settings.png) | ![xLight Settings with shorter top and left segments shifted along their edges](assets/settings-partial.png) |
+| ![xLight Settings with the glow flush to all four screen edges](assets/settings.png) | ![xLight Settings with a rounded glow inset from the screen edges](assets/settings-inset.png) |
 
 ![xLight’s compact floating toolbar with icons for power, brightness, warmth, display switching, settings, and exit](assets/toolbar.png)
 
@@ -30,6 +30,7 @@ Open **Settings** from the floating toolbar or the xLight icon in the Windows no
 | **Position** | Shifts shorter segments along their edges |
 | **Softness** | Changes how gradually the glow fades into the screen |
 | **Display** | One connected display or all displays |
+| **Edge fit** | Choose **Screen edges** for a flush glow or **Inset frame** for a rounded border above the taskbar. |
 
 The glow lets clicks through. **Cursor clearance** lets you choose a Compact, Standard, or Wide transparent spot under the pointer. Enable **Exclude from screen capture** to hide the glow and toolbar in capture apps that support Windows capture exclusion.
 
