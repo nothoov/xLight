@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5](https://github.com/nothoov/xLight/releases/tag/v0.5)
+
+- **One Settings window** with Light, Presets, Automation, and Preferences. The status line shows which preset or app is controlling the glow and how much boost time remains.
+- **Edit the preview directly.** Click a monitor edge to adjust its brightness. Drag the ends to change the length and the middle to shift shorter segments.
+- **Smaller floating toolbar** with power, brightness, presets, and a More menu. Drag it near an edge to snap it into place. xLight remembers the position on each monitor.
+- **Running-app picker** for automatic presets. You can also enter an executable name for an app that’s closed.
+- **Smoother preset changes**, an option to start quietly with Windows, and JSON preset backup and restore.
+- **New xLight logo** with a cyan X filament, plus updated light and dark layouts for different display scales.
+
 ## [0.4](https://github.com/nothoov/xLight/releases/tag/v0.4)
 
 - Adjust the brightness of each edge while keeping one master brightness control.

@@ -1,66 +1,70 @@
-<p align="center"><img src="assets/xlight-logo.png" width="120" alt="xLight bulb with a metallic cyan X"></p>
+<p align="center"><img src="assets/xlight-logo.png" width="112" alt="xLight bulb with a cyan X filament"></p>
 
 # xLight
 
-Turn the edges of your monitor into a soft light for video calls, recording, and streaming. Adjust the glow on each side, save your favorite setups, and switch between them from the keyboard or the Windows notification area.
+Use the edges of your monitor as a soft light for video calls, recording, and streaming. Brighten the side facing your webcam, dim the bottom edge, or switch lighting automatically when you bring your calling or streaming app to the front.
 
-**[Download xLight.exe](https://github.com/nothoov/xLight/releases/latest/download/xLight.exe)** · [Release notes](https://github.com/nothoov/xLight/releases/latest) · [Changelog](CHANGELOG.md)
+**[Download xLight 0.5 for Windows](https://github.com/nothoov/xLight/releases/download/v0.5/xLight.exe)** · [Release notes](https://github.com/nothoov/xLight/releases/tag/v0.5) · [Changelog](CHANGELOG.md)
 
-Run the portable executable on 64-bit Windows 10 version 2004 or newer, or on Windows 11. Open **Settings** from the floating toolbar or the xLight icon in the notification area.
+Run the portable executable on 64-bit Windows 10 version 2004 or later, or Windows 11. Open **Settings** from the toolbar’s **More** menu or the xLight icon in the notification area.
 
-## Screenshots
+![xLight 0.5 Light page with an editable monitor preview and independent edge brightness](assets/settings.png)
 
-![xLight Settings with a live monitor preview and the bottom edge brightness selected](assets/settings.png)
+## Set up your light
 
-![Lighting options showing example app presets for Teams and OBS](assets/lighting-options.png)
+1. On **Light**, use the **Display** menu or the monitor buttons above the preview when available. Choose **All displays** to light every screen. Use **Screen edges** for a flush glow or **Inset frame** for a rounded border above the taskbar.
+2. Set the master brightness and warmth. Click an edge in the preview to adjust its brightness. Use the **Top**, **Bottom**, **Left**, and **Right** buttons to turn individual sides on or off.
+3. Drag either end of the highlighted segment to adjust length. Drag the middle to move a shorter segment. Width, length, position, and softness apply to all lit edges.
 
-[Per-display preset screenshot](assets/lighting-displays.png) · [Preset shortcut screenshot](assets/lighting-shortcuts.png)
+The glow lets clicks through and clears the area under your pointer. Hold **Ctrl+Shift+F10** to see the entire desktop without the glow. Release the shortcut to bring it back.
 
-![The floating xLight toolbar with a drag grip and quick controls](assets/toolbar.png)
+[Full inset frame](assets/settings-inset.png) · [Short lights on two edges](assets/settings-partial.png) · [Light theme](assets/settings-light.png)
 
-## Shape the glow
+## Floating toolbar
 
-| Setting | What it controls |
+![Compact xLight toolbar with a drag grip, power, brightness, presets, and More](assets/toolbar.png)
+
+Drag the grip to move the toolbar. Drop it near a screen edge to snap it into place. xLight remembers where you put it on each display. Use **Presets** to switch setups and **More** (⋯) for warmth, displays, boost, and Settings. **Preferences** lets you customize the controls or reset the position.
+
+## Presets and backup
+
+![Presets page showing saved lighting setups and backup controls](assets/presets.png)
+
+Choose **Calls**, **Streaming**, or **Night** to get started. Select a preset and choose **Apply** to restore its lighting and display selection. Enter a name and select **Save** to keep your own setup. Reusing a name updates that preset.
+
+Use **Export** to save your presets to a JSON file and **Import** to bring them back. xLight skips identical presets and gives conflicting copies a new name. Your library can hold up to 16 presets.
+
+## Automation
+
+![Automation page showing example rules for Microsoft Teams and OBS](assets/lighting-options.png)
+
+| Page | What you can do |
 | --- | --- |
-| **Edges** | Click a side of the preview or use **Top**, **Bottom**, **Left**, or **Right** to turn it on or off. |
-| **Brightness** | Change the master brightness from 20% to 100%. |
-| **Edge brightness** | Choose a side and dim it independently from 0% to 100% of the master level. |
-| **Color temperature** | Shift from cool blue-white to warm amber. |
-| **Glow width** | Set the width from 30 to 160 logical pixels. |
-| **Glow length** | Light 20% to 100% of each selected edge. |
-| **Position** and **Softness** | Move shorter segments along their edges and control how gradually the glow fades. |
-| **Display** | Light one connected display or all displays. |
-| **Edge fit** | Choose **Screen edges** for a flush glow or **Inset frame** for a rounded border above the taskbar. |
+| [Displays](assets/lighting-displays.png) | Give each monitor its own preset. Choose **All displays** on the Light page to use them together. |
+| **Apps** | Pick a running app or type its executable name, choose a preset, and select **Save rule**. The rule takes priority while that app is in front. Switch away to restore your usual lighting. |
+| [Shortcuts](assets/lighting-shortcuts.png) | Assign three global keyboard shortcuts to saved presets. |
+| [Boost](assets/lighting-boost.png) | Raise brightness to full for 15 or 30 minutes while keeping the relative level of each edge. You can end a boost early. |
 
-The glow lets clicks through. **Cursor clearance** sets the size of the clear spot under your pointer. Hold **Ctrl+Shift+F10** to hide the entire glow, then release it to bring the light back.
+App and display presets scale with your master brightness. The status line shows what’s active. The Light page edits your shared setup.
 
-**Pause in fullscreen apps** hides the glow on the display occupied by a fullscreen app. **Exclude from screen capture** hides the glow and toolbar in apps that support Windows capture exclusion.
+## Preferences
 
-## Presets and lighting options
+![Preferences page showing Windows startup, capture, fullscreen, pointer, and toolbar options](assets/preferences.png)
 
-xLight includes **Calls**, **Streaming**, and **Night**. Choose a preset and select **Apply**, or choose it from **Lighting presets** in the notification-area menu. Applying a preset restores the display selection it was saved with. To save your own setup, type a name and select **Save**. Use the same name to update a preset.
+- **Start quietly with Windows** starts xLight in the notification area with your saved light state. Open Settings to bring back your enabled toolbar.
+- **Exclude from screen capture** hides the glow and toolbar in apps that support Windows capture exclusion.
+- **Pause in fullscreen apps** pauses the light on the display covered by the active fullscreen app.
+- **Cursor clearance** changes the size of the transparent spot around your pointer.
 
-Open **Lighting options** from Settings or the notification-area menu to manage these features.
-
-- **Per-display presets** let each monitor use its own saved lighting. When **All displays** is selected, those assignments run side by side.
-- **App presets** switch the glow while a matching desktop app is in the foreground. Enter the app’s executable name, such as `Zoom.exe`. The app preset takes priority while that app has focus. Your monitor or default lighting resumes when you switch away.
-- **Preset shortcuts** assign saved setups to **Ctrl+Shift+1**, **2**, or **3**.
-- **Brightness boost** raises the active glow to full brightness for 15 or 30 minutes while keeping each edge’s relative level. End it early from Lighting options or the notification-area menu.
-
-When a monitor or app preset is active, its saved brightness scales with the master brightness. The Settings preview shows the default lighting you’re editing.
-
-## Quick controls
-
-Hover over a toolbar icon to see its action. Drag the dotted grip to move the toolbar. Use **Reset toolbar position** in Settings to put it back.
+## Keyboard shortcuts
 
 | Shortcut | Action |
 | --- | --- |
 | `Ctrl+Shift+L` | Toggle the light |
-| `Ctrl+Shift+↑` | Increase brightness |
-| `Ctrl+Shift+↓` | Decrease brightness |
+| `Ctrl+Shift+↑` or `Ctrl+Shift+↓` | Raise or lower brightness |
 | `Ctrl+Shift+F10` | Hold to hide the glow |
 | `Ctrl+Shift+1`, `2`, or `3` | Apply an assigned preset |
 
 ## Updating
 
-Exit xLight before replacing the executable. Your preferences carry over. Use **Check for updates** in Settings to open the latest release when an update is available.
+Choose **Check for updates** in Preferences. Exit xLight before replacing the executable. Your settings and presets carry over. If you move the executable to a different folder, enable **Start quietly with Windows** again from the new location.
