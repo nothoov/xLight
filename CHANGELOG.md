@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4](https://github.com/nothoov/xLight/releases/tag/v0.4)
+
+- Adjust the brightness of each edge while keeping one master brightness control.
+- Give each monitor its own lighting preset, including when all displays are lit.
+- Switch lighting automatically when a matching desktop app is in the foreground.
+- Assign presets to **Ctrl+Shift+1**, **2**, and **3**.
+- Boost the light for 15 or 30 minutes from **Lighting options** or the notification-area menu.
+- Hold **Ctrl+Shift+F10** to reveal the desktop beneath the glow, then release to restore the light. The pointer still clears the glow beneath it during normal use.
+
 ## [0.3.1](https://github.com/nothoov/xLight/releases/tag/v0.3.1)
 
 - Added **Edge fit** in Settings. **Screen edges** reaches the physical screen boundary, including all four corners when all edges are enabled at 100% length. **Inset frame** keeps the rounded glow above the taskbar.
